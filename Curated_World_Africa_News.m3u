@@ -1,0 +1,32 @@
+#EXTM3U
+# Curated World + Africa English News | 29 Dec 2026
+# Only channels with publicly documented direct HLS URLs are included.
+# Some streams may be geo-blocked or change without notice.
+#EXTINF:-1 tvg-id="AlJazeera.qa@English" group-title="Top 10 World News",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="DW.de@English" group-title="Top 10 World News",DW News English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="France24.fr@English" group-title="Top 10 World News",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
+#EXTINF:-1 tvg-id="AfricanewsEnglish.fr@SD" group-title="Top 5 Africa News",Africanews English
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-id="ChannelsTV.ng@SD" group-title="Top 5 Africa News",Channels Television
+https://cs2.push2stream.com/CHANNELSTV-DVR/playlist.m3u8
+#EXTINF:-1 tvg-id="SABCNews.za@SD" group-title="Top 5 Africa News",SABC News (geo-restricted)
+https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk@UKHD" group-title="Top 10 World News",BBC News UK HD
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyNews.ie@SD" group-title="Top 10 World News",Sky News (community stream)
+https://dash4.antik.sk/live/test_skynews/playlist.m3u8
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr@SD" group-title="Top 10 World News",Euronews English
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive.us@SD" group-title="Top 10 World News",ABC News Live
+https://content.uplynk.com/channel/3324f2467c414329b3b0cc5cd987b6be.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" group-title="Top 10 World News",NHK World-Japan
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us@Europe" group-title="Top 10 World News",Bloomberg TV Europe
+https://bloomberg.com/media-manifest/streams/eu.m3u8
+#EXTINF:-1 tvg-id="AriseNews.uk@SD" group-title="Top 5 Africa News",Arise News
+https://live20.bozztv.com/dvrfl06/astv/astv-arise/index.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="Top 5 Africa News",CGTN English (includes Africa coverage)
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
